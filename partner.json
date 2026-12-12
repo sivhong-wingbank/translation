@@ -1355,7 +1355,7 @@
         "auth.personal_information.phone_input_field": "លេខទូរស័ព្ទ",
         "auth.personal_information.account_login_section_header": "ចូលគណនី",
         "auth.personal_information.account_login_phone_number_field": "ចូលដោយលេខទូរស័ព្ទ",
-        "auth.personal_information.account_login_email_field": "អ៊ីមែល登录",
+        "auth.personal_information.account_login_email_field": "អ៊ីមែល",
         "auth.personal_information.personal_name_section_header": "ឈ្មោះផ្ទាល់ខ្លួន",
         "auth.personal_information.personal_name_section_header_description": "ផ្តល់ឈ្មោះផ្ទាល់ខ្លួនជាភាសាដែលអ្នកចូលចិត្ត",
         "auth.personal_information.first_name": "នាមខ្លួន",

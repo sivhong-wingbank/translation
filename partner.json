@@ -2045,7 +2045,7 @@
         "partner_app.order_listing.accept_button": "ទទួលយក",
         "partner_app.order_listing.seek_support_button": "សុំជំនួយ",
         "partner_app.order_listing.ready_to_pickup_button": "វេចខ្ចប់រួចរាល់",
-        "partner_app.order_listing.order_item": "'@count មុខទំនិញ",
+        "partner_app.order_listing.order_item": "@count មុខទំនិញ",
         "partner_app.order_listing.order_item_plural": "@count មុខទំនិញ",
         "partner_app.order_listing.order_item_quantity_prefix": "x",
         "partner_app.order_summary.wingpoint_issues": "ថ្លៃចេញ Wingpoints",
